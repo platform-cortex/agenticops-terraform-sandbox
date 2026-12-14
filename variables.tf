@@ -19,3 +19,9 @@ variable "enable_access_logs" {
   type        = bool
   default     = true
 }
+
+variable "enable_reports" {
+  description = "Publish the weekly reports bucket."
+  type        = bool
+  default     = true
+}
